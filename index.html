@@ -740,6 +740,16 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
   <div class="timeline">
     <div class="tl-item fade-up">
       <div class="tl-dot"></div>
+      <div class="tl-date"><div class="tl-year">2027</div>01/2027</div>
+      <div>
+        <h3 class="tl-title" data-i18n="exp0_title">Student Assistant (HiWi)</h3>
+        <p class="tl-sub">TrustHLT · Prof. Ivan Habernal · Ruhr-Universität Bochum <span class="current" data-i18n="badge_starts">Starts 01/2027</span></p>
+        <p class="tl-desc" data-i18n="exp0_desc">Research software in the project TransparentNLP — trustworthy and explainable NLP/LLM systems.</p>
+        <div class="tl-tags"><span class="tech-tag">Python</span><span class="tech-tag">NLP</span><span class="tech-tag">LLMs</span><span class="tech-tag">Explainable AI</span></div>
+      </div>
+    </div>
+    <div class="tl-item fade-up">
+      <div class="tl-dot"></div>
       <div class="tl-date"><div class="tl-year">2022</div>12/2022 – 07/2026</div>
       <div>
         <h3 class="tl-title" data-i18n="exp1_title">Software Engineer (iOS)</h3>
@@ -999,7 +1009,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
   <h2 class="sec-title" data-i18n="title_contact">Get in Touch</h2>
   <div class="contact-grid">
     <div>
-      <p class="contact-intro" data-i18n="contact_desc">Now based in Bochum, Germany for my Master's. Open to Werkstudent roles in AI/ML, Data Science or Software Development — up to 20 h/week, available immediately, Ruhr area or remote. Whether you're a fellow student, a researcher, or an employer, I'd be glad to connect.</p>
+      <p class="contact-intro" data-i18n="contact_desc">Now based in Bochum, Germany for my Master's. Open to Werkstudent roles in AI/LLM engineering, data or software development — about 10–12 h/week alongside a student assistant position (more during semester breaks), available immediately; on-site or hybrid in the Ruhr/Rhineland area, or remote. Whether you're a fellow student, a researcher, or an employer, I'd be glad to connect.</p>
       <div class="contact-links">
         <a href="mailto:cagriidemirr@gmail.com" class="contact-link">
           <span class="contact-link-type">Email</span>
@@ -1058,6 +1068,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
 /* ── I18N ─────────────────────────────────────────────── */
 const translations = {
   en: {
+    exp0_title:"Student Assistant (HiWi)",exp0_desc:"Research software in the project TransparentNLP — trustworthy and explainable NLP/LLM systems.",badge_starts:"Starts 01/2027",
     nav_about:'About',nav_skills:'Skills',nav_projects:'Projects',nav_experience:'Experience',nav_education:'Education',nav_references:'References',nav_beyond:'Beyond',nav_contact:'Contact',
     hero_tag:'iOS Engineer → AI / ML · MSc @ RUB Bochum',
     hero_desc:'iOS engineer with 6+ years delivering banking and e-commerce apps for 250K+ users — now in Bochum for an M.Sc. in Applied Computer Science at Ruhr-Universität Bochum, on the way to becoming an AI / ML engineer — energy prediction pipelines, medical imaging models, on-device inference.',
@@ -1110,13 +1121,14 @@ const translations = {
     beyond_travel:"I've explored quite a bit: <strong>USA, England, Scotland, Ireland, Egypt, Germany, Albania, Belgium, Georgia, Czech Republic, France,</strong> and <strong>Netherlands</strong>. What draws me most are places with deep history — old quarters, archaeology, standing somewhere alive for centuries.",
     beyond_art:"Museums and galleries are one of my favourite ways to spend time in a new city. I'm especially drawn to <strong>colour and light</strong> — three works I keep returning to mentally, each encountered in a different country.",
     beyond_volunteer:"During university, I volunteered regularly at a local <strong>community kitchen</strong>, helping prepare and serve meals for people in need. Genuinely grounding — a reminder that meaningful work often has nothing to do with a screen.",
-    contact_desc:"Now based in Bochum, Germany for my Master's. Open to Werkstudent roles in AI/ML, Data Science or Software Development — up to 20 h/week, available immediately, Ruhr area or remote. Whether you're a fellow student, a researcher, or an employer, I'd be glad to connect.",
+    contact_desc:"Now based in Bochum, Germany for my Master's. Open to Werkstudent roles in AI/LLM engineering, data or software development — about 10–12 h/week alongside a student assistant position (more during semester breaks), available immediately; on-site or hybrid in the Ruhr/Rhineland area, or remote. Whether you're a fellow student, a researcher, or an employer, I'd be glad to connect.",
     form_name:'Name',form_email:'Email',form_message:'Message',form_send:'Send message →',
     form_name_ph:'Your name',form_email_ph:'your@email.com',form_message_ph:"What's on your mind?",
     form_success:"Message sent — I'll be in touch soon.",
     form_error:'Something went wrong. Please email me directly at cagriidemirr@gmail.com',
   },
   de: {
+    exp0_title:"Studentische Hilfskraft",exp0_desc:"Forschungssoftware im Projekt TransparentNLP — vertrauenswürdige und erklärbare NLP/LLM-Systeme.",badge_starts:"Ab 01/2027",
     nav_about:'Über mich',nav_skills:'Kenntnisse',nav_projects:'Projekte',nav_experience:'Erfahrung',nav_education:'Ausbildung',nav_references:'Referenzen',nav_beyond:'Persönliches',nav_contact:'Kontakt',
     hero_tag:'iOS-Engineer → KI / ML · M.Sc. @ RUB Bochum',
     hero_desc:'iOS-Engineer mit 6+ Jahren Erfahrung in Banking- und E-Commerce-Apps für 250K+ Nutzer — jetzt in Bochum für den M.Sc. Angewandte Informatik an der Ruhr-Universität Bochum, mit dem Ziel, KI/ML-Engineer zu werden. Energievorhersage-Pipelines, medizinische Bildgebung, On-Device-Inferenz.',
@@ -1169,13 +1181,14 @@ const translations = {
     beyond_travel:"Ich hatte das Glück, einiges zu erkunden: <strong>USA, England, Schottland, Irland, Ägypten, Deutschland, Albanien, Belgien, Georgien, Tschechien, Frankreich</strong> und die <strong>Niederlande</strong>.",
     beyond_art:"Museen und Galerien sind eine meiner liebsten Arten, Zeit in einer neuen Stadt zu verbringen. Drei Werke, zu denen ich immer wieder zurückkehre:",
     beyond_volunteer:'Während meines Studiums habe ich regelmäßig in einer gemeinnützigen Gemeinschaftsküche mitgeholfen — beim Zubereiten und Ausgeben von Mahlzeiten für Menschen in Not.',
-    contact_desc:"Jetzt in Bochum, Deutschland für meinen Master. Offen für Werkstudentenstellen in KI/ML, Data Science oder Softwareentwicklung — bis zu 20 Std./Woche, ab sofort verfügbar, im Ruhrgebiet oder remote. Ob Kommilitone, Forscher oder Arbeitgeber — ich freue mich über eine Nachricht.",
+    contact_desc:"Jetzt in Bochum, Deutschland für meinen Master. Offen für Werkstudentenstellen in KI-/LLM-Engineering, Daten oder Softwareentwicklung — ca. 10–12 Std./Woche neben einer Hilfskrafttätigkeit (in den Semesterferien mehr), ab sofort verfügbar; vor Ort oder hybrid im Ruhrgebiet/Rheinland oder remote. Ob Kommilitone, Forscher oder Arbeitgeber — ich freue mich über eine Nachricht.",
     form_name:'Name',form_email:'E-Mail',form_message:'Nachricht',form_send:'Nachricht senden →',
     form_name_ph:'Ihr Name',form_email_ph:'ihre@email.de',form_message_ph:'Ich würde gerne über... sprechen.',
     form_success:'Nachricht gesendet — ich melde mich bald.',
     form_error:'Etwas ist schiefgelaufen. Bitte schreiben Sie mir direkt an cagriidemirr@gmail.com',
   },
   tr: {
+    exp0_title:"Öğrenci Asistanı (HiWi)",exp0_desc:"TransparentNLP projesinde araştırma yazılımı — güvenilir ve açıklanabilir NLP/LLM sistemleri.",badge_starts:"01/2027'de başlıyor",
     nav_about:'Hakkımda',nav_skills:'Beceriler',nav_projects:'Projeler',nav_experience:'Deneyim',nav_education:'Eğitim',nav_references:'Referanslar',nav_beyond:'Kişisel',nav_contact:'İletişim',
     hero_tag:'iOS Mühendisi → YZ / ML · RUB Bochum Y.Lisans',
     hero_desc:"6+ yıl boyunca 250K+ kullanıcı için bankacılık ve e-ticaret uygulamaları geliştirmiş bir iOS mühendisi — şimdi Bochum'dayım ve Ruhr-Universität Bochum'da Uygulamalı Bilgisayar Bilimleri yüksek lisansı yapıyorum; hedefim YZ/ML mühendisi olmak. Enerji tahmin pipeline'ları, tıbbi görüntüleme modelleri ve cihaz üstü çıkarım.",
@@ -1228,7 +1241,7 @@ const translations = {
     beyond_travel:"<strong>ABD, İngiltere, İskoçya, İrlanda, Mısır, Almanya, Arnavutluk, Belçika, Gürcistan, Çekya, Fransa</strong> ve <strong>Hollanda</strong>'yı gezdim.",
     beyond_art:"Müzeler ve sanat galerileri yeni bir şehirde en sevdiğim aktiviteler arasında. Sürekli aklıma gelen üç eser:",
     beyond_volunteer:"Üniversite yıllarımda yerel bir toplum mutfağında düzenli olarak gönüllü çalıştım.",
-    contact_desc:"Yüksek lisansım için artık Almanya, Bochum'dayım. YZ/ML, Veri Bilimi veya Yazılım Geliştirme alanlarında Werkstudent (yarı zamanlı öğrenci) pozisyonlarına açığım — haftada 20 saate kadar, hemen başlayabilirim, Ruhr bölgesi veya uzaktan. İster öğrenci, ister araştırmacı, ister işveren olun — iletişime geçmekten memnuniyet duyarım.",
+    contact_desc:"Yüksek lisansım için artık Almanya, Bochum'dayım. YZ/LLM mühendisliği, veri veya yazılım geliştirme alanlarında Werkstudent (yarı zamanlı öğrenci) pozisyonlarına açığım — bir öğrenci asistanlığının yanında haftada yaklaşık 10–12 saat (dönem aralarında daha fazla), hemen başlayabilirim; Ruhr/Rheinland bölgesinde ofisten veya hibrit, ya da uzaktan. İster öğrenci, ister araştırmacı, ister işveren olun — iletişime geçmekten memnuniyet duyarım.",
     form_name:'İsim',form_email:'E-posta',form_message:'Mesaj',form_send:'Mesaj Gönder →',
     form_name_ph:'Adınız',form_email_ph:'siz@ornek.com',form_message_ph:'Şunları konuşmak istiyorum...',
     form_success:'Mesajınız gönderildi — yakında yazarım.',
