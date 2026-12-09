@@ -40,7 +40,7 @@
   "givenName": "Muhammed Çağrı",
   "familyName": "Demir",
   "jobTitle": "iOS & AI/ML Engineer",
-  "description": "iOS engineer with 6+ years building Swift and SwiftUI apps for 250K+ users, moving into AI/ML. M.Sc. student in Applied Computer Science at Ruhr-Universität Bochum, Germany.",
+  "description": "Software engineer with 6+ years of experience (Swift/SwiftUI apps for 250K+ users), moving into AI/ML. M.Sc. student in Applied Computer Science at Ruhr-Universität Bochum, Germany.",
   "url": "https://mcagridemir.github.io/portfolio",
   "email": "cagriidemirr@gmail.com",
   "telephone": "+4915511200196",
@@ -434,9 +434,9 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
 <section class="hero" id="hero" aria-label="Introduction">
   <div class="hero-content">
     <div class="avail-chip"><span class="avail-dot"></span><span data-i18n="available_pill">Available · Bochum</span></div>
-    <p class="hero-tag" data-i18n="hero_tag">iOS Engineer → AI / ML · MSc @ RUB Bochum</p>
+    <p class="hero-tag" data-i18n="hero_tag">Software Engineer → AI / ML · MSc @ RUB Bochum</p>
     <h1 class="hero-name">Muhammed<br>Çağrı <em>Demir</em></h1>
-    <p class="hero-desc" data-i18n="hero_desc">iOS engineer with 6+ years delivering banking and e-commerce apps for 250K+ users&nbsp;— now in Bochum for an M.Sc. in Applied Computer Science at Ruhr-Universität Bochum, on the way to becoming an AI / ML engineer. Energy prediction pipelines, medical imaging models, on-device inference.</p>
+    <p class="hero-desc" data-i18n="hero_desc">Software engineer with 6+ years of professional experience — production banking and e-commerce apps for 250K+ users&nbsp;— now in Bochum for an M.Sc. in Applied Computer Science at Ruhr-Universität Bochum, on the way to becoming an AI / ML engineer. Energy prediction pipelines, medical imaging models, on-device inference.</p>
     <div class="hero-btns">
       <a href="#contact" class="btn btn-primary" data-i18n="btn_contact">Get in touch</a>
       <a href="#projects" class="btn" data-i18n="btn_viewwork">View work ↓</a>
@@ -486,7 +486,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
     <div class="about-text">
       <p data-i18n="about_p1">Until July 2026 I was a Software Engineer (iOS) at OBSS, on a client project for BKT Bank — building the banking apps that hundreds of thousands of customers in Kosovo and Albania rely on every day. I am now in Bochum for my Master's in Applied Computer Science.</p>
       <blockquote class="pull-quote" data-i18n="pull_quote">"Six years in, I care about code that ships, teams that communicate, and problems worth solving."</blockquote>
-      <p data-i18n="about_p2">Over six-plus years I've shipped production apps for global brands — <strong>Nike, Under Armour, Bloomingdale's</strong> — and enterprise banking clients, leading architecture decisions and CI/CD pipelines in multinational teams spanning Europe, the UK, Dubai, and Albania.</p>
+      <p data-i18n="about_p2">Over six-plus years I've shipped production apps for global brands — <strong>Nike, Under Armour, Bloomingdale's</strong> — and enterprise banking clients, owning features end to end with testing and CI/CD in multinational teams spanning Europe, the UK, Dubai, and Albania.</p>
       <p data-i18n="about_p3">Alongside iOS, my work has naturally taken me toward machine learning. At <strong>carbon.ninja</strong> I built automated ETL pipelines for energy and weather data and trained predictive models for electricity consumption forecasting. I've explored deep learning — a pneumonia detection model from chest X-rays using <strong>EfficientNet-B0 with Grad-CAM</strong> — and brought on-device inference into iOS via <strong>Core ML</strong>. Most recently I built <strong>Sana</strong> — an AI health &amp; nutrition app (now on the App Store) that integrates the <strong>Claude API</strong> to bring large-language-model reasoning directly into a SwiftUI product.</p>
       <p data-i18n="about_p4">My degree has been officially evaluated by the <strong>KMK Zentralstelle</strong> as equivalent to a German Bachelor's. I hold a <strong>telc Deutsch C1 Hochschule</strong> certificate (March 2026). In 2026 I was admitted to the <strong>M.Sc. in Applied Computer Science</strong> at <strong>Ruhr-Universität Bochum</strong>, where I'll focus on AI and machine learning.</p>
       <div class="badge-row">
@@ -609,8 +609,16 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
   </div>
   <div class="proj-grid" id="projGrid">
     <figure class="frame proj-art"><img src="img/prometheus.jpg" alt="Heinrich Füger, Prometheus Brings Fire to Mankind" width="912" height="1300" loading="lazy"><figcaption>Heinrich Füger · Prometheus, 1817</figcaption></figure>
-    <div class="proj-card featured fade-up" data-cat="ios aiml">
+    <div class="proj-card featured fade-up" data-cat="aiml oss">
       <span class="proj-card-num">01</span>
+      <p class="proj-tag">RAG · LLM · In progress</p>
+      <h3 class="proj-title">RUB Study Assistant — RAG over Lecture Slides</h3>
+      <p class="proj-desc" data-i18n="pd_rag">Retrieval-augmented Q&amp;A assistant over university lecture slides that answers with source citations (slide/page): PDF ingestion → chunking → embedding retrieval → LLM answer, served via FastAPI in Docker. Work in progress (12/2026).</p>
+      <div class="tech-tags"><span class="tech-tag">Python</span><span class="tech-tag">RAG</span><span class="tech-tag">sentence-transformers</span><span class="tech-tag">FastAPI</span><span class="tech-tag">Docker</span></div>
+      <a href="https://github.com/mcagridemir/rub-study-assistant" target="_blank" rel="noopener noreferrer" class="proj-link">View on GitHub →</a>
+    </div>
+    <div class="proj-card featured fade-up" data-cat="ios aiml">
+      <span class="proj-card-num">02</span>
       <p class="proj-tag">AI · iOS · Health</p>
       <h3 class="proj-title">Sana — AI Nutrition Coach</h3>
       <p class="proj-desc" data-i18n="pd_sana">Photo-based meal analysis (calories, macros, health score) with the Claude vision API, barcode scanning, and LLM-based nutrition recommendations personalised with HealthKit data, allergies and diet type. Built in SwiftUI with HealthKit and localised into 6 languages (TR, DE, EN, ES, PT, FR) — live on the App Store.</p>
@@ -618,7 +626,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://apps.apple.com/app/id6778936512" target="_blank" rel="noopener noreferrer" class="proj-link">&#xf8ff; App Store →</a>
     </div>
     <div class="proj-card featured fade-up" data-cat="ios">
-      <span class="proj-card-num">02</span>
+      <span class="proj-card-num">03</span>
       <p class="proj-tag">Banking · iOS · Kosovo · Albania</p>
       <h3 class="proj-title">BKT Smart &amp; BKT Kosova Mobile</h3>
       <p class="proj-desc" data-i18n="pd_bkt">Core developer of two banking apps serving 250K+ users. Built National ID onboarding, account management, fund transfers, cardless withdrawals, QR payments, and RIA Money Transfer. Secured with SSL pinning, Wultra Shield, Keychain, and JWT.</p>
@@ -626,15 +634,15 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://apps.apple.com/al/app/bkt-smart/id1072668841" target="_blank" rel="noopener noreferrer" class="proj-link">&#xf8ff; App Store →</a>
     </div>
     <div class="proj-card featured fade-up" data-cat="ios">
-      <span class="proj-card-num">03</span>
+      <span class="proj-card-num">04</span>
       <p class="proj-tag">Sports · Global · Middle East</p>
       <h3 class="proj-title">Nike iOS App</h3>
-      <p class="proj-desc" data-i18n="pd_nike">Built foundational architecture and core features for Nike's regional iOS app: splash screen, fluid animations, Arabic-English RTL localisation, user registration flows, and main navigation. Analytics via SnowplowTracker and Firebase.</p>
+      <p class="proj-desc" data-i18n="pd_nike">Built core features for Nike's regional iOS app: splash screen, fluid animations, Arabic-English RTL localisation, user registration flows, and main navigation. Analytics via SnowplowTracker and Firebase.</p>
       <div class="tech-tags"><span class="tech-tag">Swift</span><span class="tech-tag">MVVM</span><span class="tech-tag">SOLID</span><span class="tech-tag">GCD</span><span class="tech-tag">CircleCI</span><span class="tech-tag">Firebase</span></div>
       <a href="https://apps.apple.com/ae/app/nike-sportswear-sneakers/id6444790147" target="_blank" rel="noopener noreferrer" class="proj-link">&#xf8ff; App Store →</a>
     </div>
     <div class="proj-card fade-up" data-cat="ios">
-      <span class="proj-card-num">04</span>
+      <span class="proj-card-num">05</span>
       <p class="proj-tag">E-Commerce · Middle East</p>
       <h3 class="proj-title">Under Armour ME</h3>
       <p class="proj-desc" data-i18n="pd_ua">Key iOS developer for product detail pages, address management, and multi-step checkout across UAE, Saudi Arabia, and Kuwait. Full Arabic-English RTL support. Implemented Click &amp; Collect with Google Maps, MapKit, and CoreLocation.</p>
@@ -642,7 +650,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://apps.apple.com/ae/app/under-armour-me-shop-online/id1591394964" target="_blank" rel="noopener noreferrer" class="proj-link">&#xf8ff; App Store →</a>
     </div>
     <div class="proj-card fade-up" data-cat="ios">
-      <span class="proj-card-num">05</span>
+      <span class="proj-card-num">06</span>
       <p class="proj-tag">Luxury E-Commerce · iOS</p>
       <h3 class="proj-title">Bloomingdale's</h3>
       <p class="proj-desc" data-i18n="pd_bloom">Contributed to the Bloomingdale's iOS app across UAE, Saudi Arabia, and Kuwait. Developed product browse, wishlist and bag management, and Apple Pay checkout. Implemented Face ID / Touch ID biometric auth with pixel-perfect luxury UI.</p>
@@ -650,7 +658,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://apps.apple.com/ae/app/bloomingdales-middle-east/id1488582211" target="_blank" rel="noopener noreferrer" class="proj-link">&#xf8ff; App Store →</a>
     </div>
     <div class="proj-card fade-up" data-cat="ios">
-      <span class="proj-card-num">06</span>
+      <span class="proj-card-num">07</span>
       <p class="proj-tag">Sneakers / Fashion · iOS</p>
       <h3 class="proj-title">Dropkick</h3>
       <p class="proj-desc" data-i18n="pd_dropkick">Built the Dropkick sneaker and streetwear app from scratch using MVVM-R: product listings, size selectors, time-limited and raffle purchase flows, push notifications for exclusive drops, and full App Store submission pipeline.</p>
@@ -658,7 +666,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://apps.apple.com/ae/app/dropkick-online-shopping/id1591789765" target="_blank" rel="noopener noreferrer" class="proj-link">&#xf8ff; App Store →</a>
     </div>
     <div class="proj-card fade-up" data-cat="ios">
-      <span class="proj-card-num">07</span>
+      <span class="proj-card-num">08</span>
       <p class="proj-tag">Luxury Retail · iOS · UAE</p>
       <h3 class="proj-title">THAT Concept Store</h3>
       <p class="proj-desc" data-i18n="pd_that">Developed core shopping flows and modular UI for this UAE luxury retail app. Secure payment flows with Keychain, optimised background processing with GCD, networking via Alamofire and URLSession.</p>
@@ -666,7 +674,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://apps.apple.com/ae/app/that-concept-store-shopping/id1503045795" target="_blank" rel="noopener noreferrer" class="proj-link">&#xf8ff; App Store →</a>
     </div>
     <div class="proj-card fade-up" data-cat="ios">
-      <span class="proj-card-num">08</span>
+      <span class="proj-card-num">09</span>
       <p class="proj-tag">Fashion · iOS · Turkey / UAE</p>
       <h3 class="proj-title">Nice Stores</h3>
       <p class="proj-desc" data-i18n="pd_nice">Built a full MVC-R shopping app from scratch for the Nice Stores fashion brand — implementing core shopping flows, modular reusable components, Firebase and Salesforce analytics, and App Store submission pipeline. Managed all networking via Alamofire/URLSession and optimised UI performance using GCD.</p>
@@ -674,7 +682,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://apps.apple.com/tr/app/id1568496600" target="_blank" rel="noopener noreferrer" class="proj-link">&#xf8ff; App Store →</a>
     </div>
     <div class="proj-card fade-up" data-cat="aiml">
-      <span class="proj-card-num">09</span>
+      <span class="proj-card-num">10</span>
       <p class="proj-tag">AI · Python &amp; R · Energy</p>
       <h3 class="proj-title">carbon.ninja — Energy AI Platform</h3>
       <p class="proj-desc" data-i18n="pd_carbon">Built automated ML data pipelines for large-scale energy and weather data ingestion. Developed and validated regression and time-series models for electricity consumption forecasting and demand-peak prevention.</p>
@@ -682,7 +690,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://carbon.ninja/" target="_blank" rel="noopener noreferrer" class="proj-link">carbon.ninja →</a>
     </div>
     <div class="proj-card featured fade-up" data-cat="aiml oss">
-      <span class="proj-card-num">10</span>
+      <span class="proj-card-num">11</span>
       <p class="proj-tag">Deep Learning · Medical AI</p>
       <h3 class="proj-title">Chest X-Ray AI — Pneumonia Detection</h3>
       <p class="proj-desc" data-i18n="pd_xray">End-to-end deep learning pipeline for pneumonia detection from chest X-rays. EfficientNet-B0 with transfer learning on the Kaggle Chest X-Ray dataset (5,800+ images), with two-phase fine-tuning for class imbalance — 87.7% test accuracy, ROC-AUC 0.96, and Grad-CAM heatmaps explaining each prediction.</p>
@@ -690,7 +698,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://github.com/mcagridemir/chest-xray-ai" target="_blank" rel="noopener noreferrer" class="proj-link">View on GitHub →</a>
     </div>
     <div class="proj-card fade-up" data-cat="aiml oss">
-      <span class="proj-card-num">11</span>
+      <span class="proj-card-num">12</span>
       <p class="proj-tag">ML · Job Market · Python</p>
       <h3 class="proj-title">ML Job Analyzer</h3>
       <p class="proj-desc" data-i18n="pd_mljob">Random Forest classifier predicting the seniority level (Entry / Mid-Senior / Director) of LinkedIn job postings from salary, work type, remote option, and title keywords — a 123K-posting Kaggle dataset filtered to 28K complete records, 72% accuracy, served through a Streamlit predictor.</p>
@@ -698,7 +706,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://github.com/mcagridemir/ml-job-analyzer" target="_blank" rel="noopener noreferrer" class="proj-link">View on GitHub →</a>
     </div>
     <div class="proj-card featured fade-up" data-cat="aiml oss">
-      <span class="proj-card-num">12</span>
+      <span class="proj-card-num">13</span>
       <p class="proj-tag">NLP · SHAP · Job Market</p>
       <h3 class="proj-title">Tech Job Market Intelligence</h3>
       <p class="proj-desc" data-i18n="pd_jobmkt">NLP on job titles (TF-IDF and LDA topic modelling) across 9K+ data-job postings, with salary regression comparing Ridge, Random Forest, and Gradient Boosting, explained using SHAP. Role segmentation with K-Means and PCA, delivered as a three-tab Streamlit app for market exploration and salary prediction.</p>
@@ -706,7 +714,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://github.com/mcagridemir/tech-job-market-intelligence" target="_blank" rel="noopener noreferrer" class="proj-link">View on GitHub →</a>
     </div>
     <div class="proj-card fade-up" data-cat="aiml oss">
-      <span class="proj-card-num">13</span>
+      <span class="proj-card-num">14</span>
       <p class="proj-tag">NLP · Voice · Python</p>
       <h3 class="proj-title">Basic Voice Assistant</h3>
       <p class="proj-desc" data-i18n="pd_voice">Voice-controlled assistant combining speech recognition, intent parsing, and TTS synthesis — an exploration of applied NLP and human-computer interaction in a constrained, real-time environment.</p>
@@ -714,7 +722,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <a href="https://github.com/mcagridemir/BasicVoiceAssistant" target="_blank" rel="noopener noreferrer" class="proj-link">View on GitHub →</a>
     </div>
     <div class="proj-card fade-up" data-cat="oss">
-      <span class="proj-card-num">14</span>
+      <span class="proj-card-num">15</span>
       <p class="proj-tag">Robotics · ROS · Python</p>
       <h3 class="proj-title">ConcentricCircle</h3>
       <p class="proj-desc" data-i18n="pd_ros">A mobile robotics project built with ROS and Python — implementing concentric circular motion patterns for autonomous robot navigation. Developed for the Mobile Robotics Programming course.</p>
@@ -780,7 +788,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
     </div>
     <div class="tl-item fade-up">
       <div class="tl-dot"></div>
-      <div class="tl-date"><div class="tl-year">2019</div>05/2019 – 08/2019</div>
+      <div class="tl-date"><div class="tl-year">2019</div>07/2019 – 08/2019</div>
       <div>
         <h3 class="tl-title" data-i18n="exp4_title">Software Engineer Intern</h3>
         <p class="tl-sub">Onur Enerji · İzmir</p>
@@ -811,7 +819,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
     <div>
       <p class="kmk-label" data-i18n="kmk_label">Official German Recognition</p>
       <p class="kmk-title" data-i18n="kmk_title">KMK Zeugnisbewertung — Degree equivalent to German Bachelor's</p>
-      <p class="kmk-desc" data-i18n="kmk_desc">Issued by the Kultusministerkonferenz (KMK) Zentralstelle für ausländisches Bildungswesen, Bonn. Reg.-Nr.: LN2025/77597-1 · August 2025. Officially confirmed as equivalent to a German Hochschulabschluss auf Bachelor-Ebene.</p>
+      <p class="kmk-desc" data-i18n="kmk_desc">Issued by the Kultusministerkonferenz (KMK) Zentralstelle für ausländisches Bildungswesen, Bonn. August 2025. Officially confirmed as equivalent to a German Hochschulabschluss auf Bachelor-Ebene.</p>
     </div>
   </div>
     </div>
@@ -833,7 +841,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <div class="tl-date"><div class="tl-year">2019</div>08/2019 – <span data-i18n="date_present">Present</span></div>
       <div>
         <h3 class="tl-title" data-i18n="edu1_title">BSc Management of Information Systems</h3>
-        <p class="tl-sub">Anadolu University · Eskişehir, Turkey · GPA 2.72</p>
+        <p class="tl-sub">Anadolu University · Eskişehir, Turkey</p>
         <p class="tl-desc" data-i18n="edu1_desc">Part-time open education degree pursued alongside a full professional career. Coursework in information systems, business analytics, database programming, algorithms, and data mining — providing a complementary perspective on the business and systems context of software and AI applications.</p>
       </div>
     </div>
@@ -842,7 +850,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
       <div class="tl-date"><div class="tl-year">2015</div>08/2015 – 08/2020</div>
       <div>
         <h3 class="tl-title" data-i18n="edu2_title">BSc Software Engineering</h3>
-        <p class="tl-sub">Beykent University · Istanbul, Turkey · GPA 2.7 / 4.0</p>
+        <p class="tl-sub">Beykent University · Istanbul, Turkey</p>
         <p class="tl-desc" data-i18n="edu2_desc">Full-time software engineering programme, all instruction 100% in English. Covered algorithms, data structures, software architecture, operating systems, databases, NLP, AI, mobile development, and mobile robotics. Graduated with A / A− on both Senior Design Projects. KMK-evaluated as equivalent to a German Bachelor's degree (August 2025).</p>
         <div class="tl-tags"><span class="tech-tag">AI &amp; NLP</span><span class="tech-tag">Mobile Robotics</span><span class="tech-tag">KMK-recognised</span></div>
       </div>
@@ -862,14 +870,14 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
     <div class="lang-item fade-up">
       <div class="lang-name">Deutsch</div>
       <div class="lang-level">telc C1 Hochschule</div>
-      <div class="lang-note">Befriedigend · 154/214 Pkt. · 23.03.2026</div>
+      <div class="lang-note">03/2026</div>
     </div>
   </div>
 
   <h3 class="edu-section-title" data-i18n="certs_title">Certificates</h3>
   <div class="cert-list">
-    <div class="cert-item fade-up"><span class="cert-name">KMK Zeugnisbewertung — Equivalent to German Bachelor's (Reg.-Nr. LN2025/77597-1)</span><span class="cert-meta">KMK · 08/2025</span></div>
-    <div class="cert-item fade-up"><span class="cert-name">telc Deutsch C1 Hochschule — Befriedigend · 154/214 Pkt. (Schriftlich 115/166 · Mündlich 39/48)</span><span class="cert-meta">telc · 03/2026</span></div>
+    <div class="cert-item fade-up"><span class="cert-name">KMK Zeugnisbewertung — Equivalent to German Bachelor's</span><span class="cert-meta">KMK · 08/2025</span></div>
+    <div class="cert-item fade-up"><span class="cert-name">telc Deutsch C1 Hochschule</span><span class="cert-meta">telc · 03/2026</span></div>
     <div class="cert-item fade-up"><span class="cert-name">Deutschkurs DEZ C1.2 — Teilnahmebestätigung</span><span class="cert-meta">Goethe-Institut İzmir · 12/2025</span></div>
     <div class="cert-item fade-up"><span class="cert-name">Claude 101 — Course Completion Badge</span><span class="cert-meta">Anthropic / Claude Academy · 09/2026<a class="cert-verify" href="https://academy.claude.com/verify/d02d0120ba36d06841ece6fb2bbe95f9" target="_blank" rel="noopener noreferrer">Verify ↗</a></span></div>
     <div class="cert-item fade-up"><span class="cert-name">Claude Code 101 — Course Completion Badge</span><span class="cert-meta">Anthropic / Claude Academy · 09/2026<a class="cert-verify" href="https://academy.claude.com/verify/fb75a1c4c7e50cf7af84a460dcfeeb8a" target="_blank" rel="noopener noreferrer">Verify ↗</a></span></div>
@@ -885,12 +893,12 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
   <span class="sec-num">06</span>
   <p class="sec-eyebrow" data-i18n="nav_references">References</p>
   <h2 class="sec-title" data-i18n="title_references">Recommendations</h2>
-  <p class="sec-intro" data-i18n="ref_intro">Reference letters from academic supervisors at Yaşar University and from my first industry employer. All available upon request.</p>
+  <p class="sec-intro" data-i18n="ref_intro">Reference letters from academic supervisors and industry managers. All available upon request.</p>
   <div class="ref-grid">
     <div class="ref-card fade-up">
       <div class="ref-header">
         <div class="ref-avatar" style="background:#1a52b8">MSÜ</div>
-        <span class="ref-source" data-i18n="ref_src_acad">Academic · Yaşar University</span>
+        <span class="ref-source" data-i18n="ref_src_acad">Academic Reference</span>
       </div>
       <h3 class="ref-name">Prof. Dr. Mehmet S. Ünlütürk</h3>
       <p class="ref-role" data-i18n="ref1_role">Software Engineering Dept. · PhD from IIT Chicago</p>
@@ -899,7 +907,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
     <div class="ref-card fade-up">
       <div class="ref-header">
         <div class="ref-avatar" style="background:#0d3d8a">KK</div>
-        <span class="ref-source" data-i18n="ref_src_acad">Academic · Yaşar University</span>
+        <span class="ref-source" data-i18n="ref_src_acad">Academic Reference</span>
       </div>
       <h3 class="ref-name">Assoc. Prof. Dr. Korhan Karabulut</h3>
       <p class="ref-role" data-i18n="ref2_role">Head of Software Engineering Dept.</p>
@@ -908,7 +916,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
     <div class="ref-card fade-up">
       <div class="ref-header">
         <div class="ref-avatar" style="background:#1256a3">KE</div>
-        <span class="ref-source" data-i18n="ref_src_acad">Academic · Yaşar University</span>
+        <span class="ref-source" data-i18n="ref_src_acad">Academic Reference</span>
       </div>
       <h3 class="ref-name">Asst. Prof. Dr. Kazım Erdoğdu</h3>
       <p class="ref-role" data-i18n="ref3_role">Department of Software Engineering</p>
@@ -1009,7 +1017,7 @@ footer .frieze{margin:0;height:46px;border-bottom:0}
   <h2 class="sec-title" data-i18n="title_contact">Get in Touch</h2>
   <div class="contact-grid">
     <div>
-      <p class="contact-intro" data-i18n="contact_desc">Now based in Bochum, Germany for my Master's. Open to Werkstudent roles in AI/LLM engineering, data or software development — about 10–12 h/week alongside a student assistant position (more during semester breaks), available immediately; on-site or hybrid in the Ruhr/Rhineland area, or remote. Whether you're a fellow student, a researcher, or an employer, I'd be glad to connect.</p>
+      <p class="contact-intro" data-i18n="contact_desc">Now based in Bochum, Germany for my Master's. Open to Werkstudent roles in AI/LLM engineering, data or software development — 10–20 h/week during lectures by arrangement, up to full-time during semester breaks, available immediately; on-site or hybrid in the Ruhr/Rhineland area, or remote. Whether you're a fellow student, a researcher, or an employer, I'd be glad to connect.</p>
       <div class="contact-links">
         <a href="mailto:cagriidemirr@gmail.com" class="contact-link">
           <span class="contact-link-type">Email</span>
@@ -1070,12 +1078,12 @@ const translations = {
   en: {
     exp0_title:"Student Assistant (HiWi)",exp0_desc:"Research software in the project TransparentNLP — trustworthy and explainable NLP/LLM systems.",badge_starts:"Starts 01/2027",
     nav_about:'About',nav_skills:'Skills',nav_projects:'Projects',nav_experience:'Experience',nav_education:'Education',nav_references:'References',nav_beyond:'Beyond',nav_contact:'Contact',
-    hero_tag:'iOS Engineer → AI / ML · MSc @ RUB Bochum',
-    hero_desc:'iOS engineer with 6+ years delivering banking and e-commerce apps for 250K+ users — now in Bochum for an M.Sc. in Applied Computer Science at Ruhr-Universität Bochum, on the way to becoming an AI / ML engineer — energy prediction pipelines, medical imaging models, on-device inference.',
+    hero_tag:'Software Engineer → AI / ML · MSc @ RUB Bochum',
+    hero_desc:'Software engineer with 6+ years of professional experience — production banking and e-commerce apps for 250K+ users — now in Bochum for an M.Sc. in Applied Computer Science at Ruhr-Universität Bochum, on the way to becoming an AI / ML engineer — energy prediction pipelines, medical imaging models, on-device inference.',
     available_pill:'Available · Bochum',
     title_about:'Who I am',title_skills:'Technical Expertise',title_projects:'Work & Projects',title_experience:'Work History',title_education:'Academic Background',title_references:'Recommendations',title_beyond:'Outside of Work',title_contact:"Get in Touch",
     about_p1:"Until July 2026 I was a Software Engineer (iOS) at OBSS, on a client project for BKT Bank — building the banking apps that hundreds of thousands of customers in Kosovo and Albania rely on every day. I am now in Bochum for my Master's in Applied Computer Science.",
-    about_p2:"Over six-plus years I've shipped production apps for global brands — <strong>Nike, Under Armour, Bloomingdale's</strong> — and enterprise banking clients, leading architecture decisions and CI/CD pipelines in multinational teams across Europe, the UK, Dubai, and Albania.",
+    about_p2:"Over six-plus years I've shipped production apps for global brands — <strong>Nike, Under Armour, Bloomingdale's</strong> — and enterprise banking clients, owning features end to end with testing and CI/CD in multinational teams across Europe, the UK, Dubai, and Albania.",
     about_p3:'Alongside iOS, my work has naturally taken me toward machine learning. At <strong>carbon.ninja</strong> I built ETL pipelines and trained forecasting models. I\'ve explored deep learning — a pneumonia detection model using <strong>EfficientNet-B0 with Grad-CAM</strong> — and brought on-device inference into iOS via <strong>Core ML</strong>. Most recently I built <strong>Sana</strong> — an AI health & nutrition app (now on the App Store) that integrates the <strong>Claude API</strong> to bring large-language-model reasoning directly into a SwiftUI product.',
     about_p4:"My degree has been officially evaluated by the <strong>KMK Zentralstelle</strong> as equivalent to a German Bachelor's. I hold a <strong>telc Deutsch C1 Hochschule</strong> certificate (March 2026). In 2026 I was admitted to the <strong>M.Sc. in Applied Computer Science</strong> at <strong>Ruhr-Universität Bochum</strong>, where I'll focus on AI and machine learning.",
     pull_quote:'"Six years in, I care about code that ships, teams that communicate, and problems worth solving."',
@@ -1089,8 +1097,8 @@ const translations = {
     projects_intro:'Production apps shipped for global brands and financial institutions, plus personal machine learning projects.',
     exp_intro:'6+ years across fintech, global retail, and energy tech — from İzmir to Istanbul, with teams spanning Europe, the UK, the Middle East, and the Balkans.',
     languages_title:'Languages',certs_title:'Certificates',
-    kmk_label:'Official German Recognition',kmk_title:'KMK Zeugnisbewertung — Degree equivalent to German Bachelor\'s',kmk_desc:'Issued by the Kultusministerkonferenz (KMK) Zentralstelle für ausländisches Bildungswesen, Bonn. Reg.-Nr.: LN2025/77597-1 · August 2025. Officially confirmed as equivalent to a German Hochschulabschluss auf Bachelor-Ebene.',
-    ref_intro:'Reference letters from academic supervisors at Yaşar University and from industry managers at OBSS, EPAM Systems, and Onur Enerji. All available upon request.',
+    kmk_label:'Official German Recognition',kmk_title:'KMK Zeugnisbewertung — Degree equivalent to German Bachelor\'s',kmk_desc:'Issued by the Kultusministerkonferenz (KMK) Zentralstelle für ausländisches Bildungswesen, Bonn. August 2025. Officially confirmed as equivalent to a German Hochschulabschluss auf Bachelor-Ebene.',
+    ref_intro:'Reference letters from academic supervisors and from industry managers at OBSS, EPAM Systems, and Onur Enerji. All available upon request.',
     rub_label:"Current · Master's",rub_title:"M.Sc. Applied Computer Science — Ruhr-Universität Bochum",rub_desc:"Studying in the Angewandte Informatik (Applied Computer Science) Master's programme at Ruhr-Universität Bochum, Germany, since Winter Semester 2026/27 — expected graduation 09/2028. The next step in moving from iOS engineering into AI / ML.",
     edu0_title:"M.Sc. Applied Computer Science",edu0_desc:"Focus on machine learning. Current coursework: Deep Learning, NLP with Deep Learning, and AI Ethics and Society. Expected graduation 09/2028.",badge_accepted:"In progress",date_present:"Present",
     sk_ios:"iOS / Swift",sk_aiml:"AI / ML / Data",sk_eng:"Engineering",sk_core:"Core",sk_fw:"Frameworks & Tools",sk_lib:"Libraries & Tools",sk_tools:"Tools & Practices",lang_native:"Native",
@@ -1102,17 +1110,17 @@ const translations = {
     edu1_desc:"Part-time open education degree pursued alongside a full professional career. Coursework in information systems, business analytics, database programming, algorithms, and data mining — providing a complementary perspective on the business and systems context of software and AI applications.",
     edu2_desc:"Full-time software engineering programme, all instruction 100% in English. Covered algorithms, data structures, software architecture, operating systems, databases, NLP, AI, mobile development, and mobile robotics. Graduated with A / A− on both Senior Design Projects. KMK-evaluated as equivalent to a German Bachelor's degree (August 2025).",
     ref1_role:"Software Engineering Dept. · PhD from IIT Chicago",ref2_role:"Head of Software Engineering Dept.",ref3_role:"Department of Software Engineering",ref4_role:"CEO, Onur Enerji & carbon.ninja",ref5_role:"AI GTM Lead, Google · Former Manager at OBSS",ref6_role:"Mobile Tech Lead, EPAM Systems",
-    ref_src_acad:"Academic · Yaşar University",ref_src_onur:"Industry · Onur Enerji",ref_src_obss:"Industry · OBSS",ref_src_epam:"Industry · EPAM Systems",
+    ref_src_acad:"Academic Reference",ref_src_onur:"Industry · Onur Enerji",ref_src_obss:"Industry · OBSS",ref_src_epam:"Industry · EPAM Systems",
     pd_sana:"Photo-based meal analysis (calories, macros, health score) with the Claude vision API, barcode scanning, and LLM-based nutrition recommendations personalised with HealthKit data, allergies and diet type. Built in SwiftUI with HealthKit and localised into 6 languages (TR, DE, EN, ES, PT, FR) — live on the App Store.",
     pd_bkt:"Core developer of two banking apps serving 250K+ users. Built National ID onboarding, account management, fund transfers, cardless withdrawals, QR payments, and RIA Money Transfer. Secured with SSL pinning, Wultra Shield, Keychain, and JWT.",
-    pd_nike:"Built foundational architecture and core features for Nike's regional iOS app: splash screen, fluid animations, Arabic-English RTL localisation, user registration flows, and main navigation. Analytics via SnowplowTracker and Firebase.",
+    pd_nike:"Built core features for Nike's regional iOS app: splash screen, fluid animations, Arabic-English RTL localisation, user registration flows, and main navigation. Analytics via SnowplowTracker and Firebase.",
     pd_ua:"Key iOS developer for product detail pages, address management, and multi-step checkout across UAE, Saudi Arabia, and Kuwait. Full Arabic-English RTL support. Implemented Click & Collect with Google Maps, MapKit, and CoreLocation.",
     pd_bloom:"Contributed to the Bloomingdale's iOS app across UAE, Saudi Arabia, and Kuwait. Developed product browse, wishlist and bag management, and Apple Pay checkout. Implemented Face ID / Touch ID biometric auth with pixel-perfect luxury UI.",
     pd_dropkick:"Built the Dropkick sneaker and streetwear app from scratch using MVVM-R: product listings, size selectors, time-limited and raffle purchase flows, push notifications for exclusive drops, and full App Store submission pipeline.",
     pd_that:"Developed core shopping flows and modular UI for this UAE luxury retail app. Secure payment flows with Keychain, optimised background processing with GCD, networking via Alamofire and URLSession.",
     pd_nice:"Built a full MVC-R shopping app from scratch for the Nice Stores fashion brand — implementing core shopping flows, modular reusable components, Firebase and Salesforce analytics, and App Store submission pipeline. Managed all networking via Alamofire/URLSession and optimised UI performance using GCD.",
     pd_carbon:"Built automated ML data pipelines for large-scale energy and weather data ingestion. Developed and validated regression and time-series models for electricity consumption forecasting and demand-peak prevention.",
-    pd_xray:"End-to-end deep learning pipeline for pneumonia detection from chest X-rays. EfficientNet-B0 with transfer learning on the Kaggle Chest X-Ray dataset (5,800+ images), with two-phase fine-tuning for class imbalance — 87.7% test accuracy, ROC-AUC 0.96, and Grad-CAM heatmaps explaining each prediction.",
+    pd_rag:"Retrieval-augmented Q&amp;A assistant over university lecture slides that answers with source citations (slide/page): PDF ingestion → chunking → embedding retrieval → LLM answer, served via FastAPI in Docker. Work in progress (12/2026).",pd_xray:"End-to-end deep learning pipeline for pneumonia detection from chest X-rays. EfficientNet-B0 with transfer learning on the Kaggle Chest X-Ray dataset (5,800+ images), with two-phase fine-tuning for class imbalance — 87.7% test accuracy, ROC-AUC 0.96, and Grad-CAM heatmaps explaining each prediction.",
     pd_mljob:"Random Forest classifier predicting the seniority level (Entry / Mid-Senior / Director) of LinkedIn job postings from salary, work type, remote option, and title keywords — a 123K-posting Kaggle dataset filtered to 28K complete records, 72% accuracy, served through a Streamlit predictor.",pd_jobmkt:"NLP on job titles (TF-IDF and LDA topic modelling) across 9K+ data-job postings, with salary regression comparing Ridge, Random Forest, and Gradient Boosting, explained using SHAP. Role segmentation with K-Means and PCA, delivered as a three-tab Streamlit app for market exploration and salary prediction.",
     pd_voice:"Voice-controlled assistant combining speech recognition, intent parsing, and TTS synthesis — an exploration of applied NLP and human-computer interaction in a constrained, real-time environment.",
     pd_ros:"A mobile robotics project built with ROS and Python — implementing concentric circular motion patterns for autonomous robot navigation. Developed for the Mobile Robotics Programming course.",
@@ -1121,7 +1129,7 @@ const translations = {
     beyond_travel:"I've explored quite a bit: <strong>USA, England, Scotland, Ireland, Egypt, Germany, Albania, Belgium, Georgia, Czech Republic, France,</strong> and <strong>Netherlands</strong>. What draws me most are places with deep history — old quarters, archaeology, standing somewhere alive for centuries.",
     beyond_art:"Museums and galleries are one of my favourite ways to spend time in a new city. I'm especially drawn to <strong>colour and light</strong> — three works I keep returning to mentally, each encountered in a different country.",
     beyond_volunteer:"During university, I volunteered regularly at a local <strong>community kitchen</strong>, helping prepare and serve meals for people in need. Genuinely grounding — a reminder that meaningful work often has nothing to do with a screen.",
-    contact_desc:"Now based in Bochum, Germany for my Master's. Open to Werkstudent roles in AI/LLM engineering, data or software development — about 10–12 h/week alongside a student assistant position (more during semester breaks), available immediately; on-site or hybrid in the Ruhr/Rhineland area, or remote. Whether you're a fellow student, a researcher, or an employer, I'd be glad to connect.",
+    contact_desc:"Now based in Bochum, Germany for my Master's. Open to Werkstudent roles in AI/LLM engineering, data or software development — 10–20 h/week during lectures by arrangement, up to full-time during semester breaks, available immediately; on-site or hybrid in the Ruhr/Rhineland area, or remote. Whether you're a fellow student, a researcher, or an employer, I'd be glad to connect.",
     form_name:'Name',form_email:'Email',form_message:'Message',form_send:'Send message →',
     form_name_ph:'Your name',form_email_ph:'your@email.com',form_message_ph:"What's on your mind?",
     form_success:"Message sent — I'll be in touch soon.",
@@ -1130,12 +1138,12 @@ const translations = {
   de: {
     exp0_title:"Studentische Hilfskraft",exp0_desc:"Forschungssoftware im Projekt TransparentNLP — vertrauenswürdige und erklärbare NLP/LLM-Systeme.",badge_starts:"Ab 01/2027",
     nav_about:'Über mich',nav_skills:'Kenntnisse',nav_projects:'Projekte',nav_experience:'Erfahrung',nav_education:'Ausbildung',nav_references:'Referenzen',nav_beyond:'Persönliches',nav_contact:'Kontakt',
-    hero_tag:'iOS-Engineer → KI / ML · M.Sc. @ RUB Bochum',
-    hero_desc:'iOS-Engineer mit 6+ Jahren Erfahrung in Banking- und E-Commerce-Apps für 250K+ Nutzer — jetzt in Bochum für den M.Sc. Angewandte Informatik an der Ruhr-Universität Bochum, mit dem Ziel, KI/ML-Engineer zu werden. Energievorhersage-Pipelines, medizinische Bildgebung, On-Device-Inferenz.',
+    hero_tag:'Software-Engineer → KI / ML · M.Sc. @ RUB Bochum',
+    hero_desc:'Software-Engineer mit 6+ Jahren Berufserfahrung — Banking- und E-Commerce-Apps für 250K+ Nutzer — jetzt in Bochum für den M.Sc. Angewandte Informatik an der Ruhr-Universität Bochum, mit dem Ziel, KI/ML-Engineer zu werden. Energievorhersage-Pipelines, medizinische Bildgebung, On-Device-Inferenz.',
     available_pill:'Verfügbar · Bochum',
     title_about:'Über mich',title_skills:'Technische Kenntnisse',title_projects:'Arbeiten & Projekte',title_experience:'Berufserfahrung',title_education:'Akademischer Hintergrund',title_references:'Empfehlungen',title_beyond:'Außerhalb der Arbeit',title_contact:'Kontakt aufnehmen',
     about_p1:"Bis Juli 2026 war ich Software Engineer (iOS) bei OBSS, im Kundenprojekt für die BKT Bank — ich entwickelte die Banking-Apps, auf die hunderttausende Kunden in Kosovo und Albanien täglich angewiesen sind. Jetzt bin ich für meinen Master in Angewandter Informatik in Bochum.",
-    about_p2:"In mehr als sechs Jahren habe ich Produktions-Apps für globale Marken geliefert — <strong>Nike, Under Armour, Bloomingdale's</strong> — sowie für Enterprise-Banking-Kunden, wobei ich Architekturentscheidungen und CI/CD-Pipelines in multinationalen Teams leitete.",
+    about_p2:"In mehr als sechs Jahren habe ich Produktions-Apps für globale Marken geliefert — <strong>Nike, Under Armour, Bloomingdale's</strong> — sowie für Enterprise-Banking-Kunden, mit eigenverantwortlich umgesetzten Features, Tests und CI/CD in multinationalen Teams.",
     about_p3:'Neben iOS hat mich meine Arbeit natürlich in Richtung Machine Learning und Daten geführt. Bei <strong>carbon.ninja</strong> habe ich automatisierte ETL-Pipelines aufgebaut und Vorhersagemodelle trainiert. Ich habe Deep Learning erkundet — ein Pneumonie-Erkennungsmodell mit <strong>EfficientNet-B0 und Grad-CAM</strong> — und On-Device-Inferenz in iOS via <strong>Core ML</strong> integriert. Zuletzt habe ich <strong>Sana</strong> entwickelt — eine KI-App für Gesundheit und Ernährung (jetzt im App Store), die die <strong>Claude API</strong> integriert und die Leistung großer Sprachmodelle direkt in ein SwiftUI-Produkt bringt.',
     about_p4:"Mein türkisches Abschlusszeugnis wurde von der <strong>KMK Zentralstelle</strong> als äquivalent zu einem deutschen Bachelorabschluss anerkannt. Ich besitze das <strong>telc Deutsch C1 Hochschule</strong>-Zertifikat (März 2026). 2026 wurde ich für den <strong>M.Sc. Angewandte Informatik</strong> an der <strong>Ruhr-Universität Bochum</strong> zugelassen, wo ich mich auf KI und maschinelles Lernen konzentrieren werde.",
     pull_quote:'"Nach sechs Jahren kümmere ich mich um Code, der läuft, Teams die kommunizieren, und Probleme, die es wert sind gelöst zu werden."',
@@ -1149,8 +1157,8 @@ const translations = {
     projects_intro:'Produktions-Apps für globale Marken und Finanzinstitute sowie persönliche Machine-Learning-Projekte.',
     exp_intro:'Über 6 Jahre in Fintech, globalem Handel und Energietechnologie — von İzmir bis Istanbul, mit Teams in Europa, dem Vereinigten Königreich, dem Nahen Osten und dem Balkan.',
     languages_title:'Sprachen',certs_title:'Zertifikate',
-    kmk_label:'Offizielle deutsche Anerkennung',kmk_title:'KMK Zeugnisbewertung — Gleichwertig mit deutschem Bachelor',kmk_desc:'Ausgestellt von der KMK Zentralstelle für ausländisches Bildungswesen, Bonn. Reg.-Nr. LN2025/77597-1, August 2025. Offiziell anerkannt als gleichwertig mit einem deutschen Hochschulabschluss auf Bachelor-Ebene.',
-    ref_intro:'Empfehlungsschreiben von akademischen Betreuern der Yaşar Universität und von Vorgesetzten bei OBSS, EPAM Systems und Onur Enerji. Alle auf Anfrage erhältlich.',
+    kmk_label:'Offizielle deutsche Anerkennung',kmk_title:'KMK Zeugnisbewertung — Gleichwertig mit deutschem Bachelor',kmk_desc:'Ausgestellt von der KMK Zentralstelle für ausländisches Bildungswesen, Bonn. August 2025. Offiziell anerkannt als gleichwertig mit einem deutschen Hochschulabschluss auf Bachelor-Ebene.',
+    ref_intro:'Empfehlungsschreiben von akademischen Betreuern und von Vorgesetzten bei OBSS, EPAM Systems und Onur Enerji. Alle auf Anfrage erhältlich.',
     rub_label:"Aktuell · Master",rub_title:"M.Sc. Angewandte Informatik — Ruhr-Universität Bochum",rub_desc:"Masterstudium der Angewandten Informatik an der Ruhr-Universität Bochum, Deutschland, seit dem Wintersemester 2026/27 — voraussichtlicher Abschluss 09/2028. Der nächste Schritt vom iOS-Engineering hin zu KI / ML.",
     edu0_title:"M.Sc. Angewandte Informatik",edu0_desc:"Schwerpunkt maschinelles Lernen. Aktuelle Module: Deep Learning, NLP with Deep Learning und AI Ethics and Society. Voraussichtlicher Abschluss 09/2028.",badge_accepted:"Laufend",date_present:"heute",
     sk_ios:"iOS / Swift",sk_aiml:"KI / ML / Daten",sk_eng:"Entwicklung",sk_core:"Kern",sk_fw:"Frameworks & Tools",sk_lib:"Bibliotheken & Tools",sk_tools:"Tools & Methoden",lang_native:"Muttersprache",
@@ -1162,17 +1170,17 @@ const translations = {
     edu1_desc:"Berufsbegleitendes Fernstudium parallel zur vollen beruflichen Tätigkeit. Schwerpunkte in Informationssystemen, Business Analytics, Datenbankprogrammierung, Algorithmen und Data Mining — eine ergänzende Perspektive auf den geschäftlichen und systemischen Kontext von Software- und KI-Anwendungen.",
     edu2_desc:"Vollzeit-Studium der Softwaretechnik, vollständig auf Englisch. Inhalte: Algorithmen, Datenstrukturen, Softwarearchitektur, Betriebssysteme, Datenbanken, NLP, KI, Mobile-Entwicklung und mobile Robotik. Abschluss mit A / A− in beiden Abschlussprojekten. Von der KMK als gleichwertig mit einem deutschen Bachelorabschluss bewertet (August 2025).",
     ref1_role:"Fachbereich Softwaretechnik · PhD vom IIT Chicago",ref2_role:"Leiter des Fachbereichs Softwaretechnik",ref3_role:"Fachbereich Softwaretechnik",ref4_role:"CEO, Onur Enerji & carbon.ninja",ref5_role:"AI GTM Lead, Google · ehem. Managerin bei OBSS",ref6_role:"Mobile Tech Lead, EPAM Systems",
-    ref_src_acad:"Akademisch · Yaşar Universität",ref_src_onur:"Industrie · Onur Enerji",ref_src_obss:"Industrie · OBSS",ref_src_epam:"Industrie · EPAM Systems",
+    ref_src_acad:"Akademische Referenz",ref_src_onur:"Industrie · Onur Enerji",ref_src_obss:"Industrie · OBSS",ref_src_epam:"Industrie · EPAM Systems",
     pd_sana:"Fotobasierte Mahlzeitenanalyse (Kalorien, Makros, Health Score) mit der Claude Vision API, Barcode-Scan und LLM-gestützte Ernährungsempfehlungen, personalisiert anhand von HealthKit-Daten, Allergien und Ernährungsform. Entwickelt mit SwiftUI und HealthKit, lokalisiert in 6 Sprachen (TR, DE, EN, ES, PT, FR) — im App Store verfügbar.",
     pd_bkt:"Kernentwickler zweier Banking-Apps für über 250K Nutzer. Umsetzung von Onboarding per nationalem Ausweis, Kontoverwaltung, Überweisungen, kardenlosen Abhebungen, QR-Zahlungen und RIA Money Transfer. Abgesichert mit SSL-Pinning, Wultra Shield, Keychain und JWT.",
-    pd_nike:"Aufbau der grundlegenden Architektur und Kernfunktionen für Nikes regionale iOS-App: Splash Screen, flüssige Animationen, arabisch-englische RTL-Lokalisierung, Registrierungsflows und Hauptnavigation. Analytics über SnowplowTracker und Firebase.",
+    pd_nike:"Entwicklung von Kernfunktionen für Nikes regionale iOS-App: Splash Screen, flüssige Animationen, arabisch-englische RTL-Lokalisierung, Registrierungsflows und Hauptnavigation. Analytics über SnowplowTracker und Firebase.",
     pd_ua:"Wesentlicher iOS-Entwickler für Produktdetailseiten, Adressverwaltung und mehrstufigen Checkout in den VAE, Saudi-Arabien und Kuwait. Vollständige arabisch-englische RTL-Unterstützung. Umsetzung von Click & Collect mit Google Maps, MapKit und CoreLocation.",
     pd_bloom:"Mitarbeit an der Bloomingdale's-iOS-App in den VAE, Saudi-Arabien und Kuwait. Entwicklung von Produktsuche, Wunschlisten- und Warenkorbverwaltung sowie Apple-Pay-Checkout. Umsetzung der Face-ID-/Touch-ID-Authentifizierung mit pixelgenauer Luxus-UI.",
     pd_dropkick:"Vollständige Neuentwicklung der Sneaker- und Streetwear-App Dropkick mit MVVM-R: Produktlisten, Größenauswahl, zeitlich begrenzte und Verlosungs-Kaufflows, Push-Benachrichtigungen für exklusive Drops und kompletter App-Store-Einreichungsprozess.",
     pd_that:"Entwicklung der zentralen Shopping-Flows und der modularen UI für diese Luxus-Retail-App aus den VAE. Sichere Zahlungsflows mit Keychain, optimierte Hintergrundverarbeitung mit GCD, Networking über Alamofire und URLSession.",
     pd_nice:"Vollständige Neuentwicklung einer MVC-R-Shopping-App für die Modemarke Nice Stores — mit zentralen Shopping-Flows, modularen wiederverwendbaren Komponenten, Firebase- und Salesforce-Analytics sowie App-Store-Einreichung. Gesamtes Networking über Alamofire/URLSession und UI-Performance-Optimierung mit GCD.",
     pd_carbon:"Aufbau automatisierter ML-Datenpipelines für die Aufnahme großer Energie- und Wetterdatenmengen. Entwicklung und Validierung von Regressions- und Zeitreihenmodellen zur Prognose des Stromverbrauchs und zur Vermeidung von Lastspitzen.",
-    pd_xray:"Durchgängige Deep-Learning-Pipeline zur Pneumonie-Erkennung aus Röntgen-Thoraxbildern. EfficientNet-B0 mit Transfer Learning auf dem Kaggle-Datensatz (über 5.800 Bilder), mit zweiphasigem Fine-Tuning gegen das Klassenungleichgewicht — 87,7 % Testgenauigkeit, ROC-AUC 0,96, und Grad-CAM-Heatmaps, die jede Vorhersage erklären.",
+    pd_rag:"RAG-basierter Frage-Antwort-Assistent für Vorlesungsfolien mit Quellenangaben (Folie/Seite): PDF-Einlesen → Chunking → Embedding-Retrieval → LLM-Antwort, bereitgestellt über FastAPI in Docker. In Arbeit (12/2026).",pd_xray:"Durchgängige Deep-Learning-Pipeline zur Pneumonie-Erkennung aus Röntgen-Thoraxbildern. EfficientNet-B0 mit Transfer Learning auf dem Kaggle-Datensatz (über 5.800 Bilder), mit zweiphasigem Fine-Tuning gegen das Klassenungleichgewicht — 87,7 % Testgenauigkeit, ROC-AUC 0,96, und Grad-CAM-Heatmaps, die jede Vorhersage erklären.",
     pd_mljob:"Random-Forest-Klassifikator, der die Senioritätsstufe (Entry / Mid-Senior / Director) von LinkedIn-Stellenanzeigen aus Gehalt, Arbeitsform, Remote-Option und Titel-Keywords vorhersagt — ein Kaggle-Datensatz mit 123.000 Anzeigen, gefiltert auf 28.000 vollständige Einträge, 72 % Genauigkeit, bereitgestellt über einen Streamlit-Predictor.",pd_jobmkt:"NLP auf Stellentiteln (TF-IDF und LDA-Themenmodellierung) über mehr als 9.000 Daten-Stellenanzeigen, mit Gehaltsregression im Vergleich von Ridge, Random Forest und Gradient Boosting, erklärt mit SHAP. Rollensegmentierung mit K-Means und PCA, ausgeliefert als dreiteilige Streamlit-App zur Marktanalyse und Gehaltsprognose.",
     pd_voice:"Sprachgesteuerter Assistent mit Spracherkennung, Intent-Parsing und TTS-Synthese — eine Erkundung von angewandtem NLP und Mensch-Computer-Interaktion in einer eingeschränkten Echtzeitumgebung.",
     pd_ros:"Ein mobiles Robotik-Projekt mit ROS und Python — Umsetzung konzentrischer Kreisbewegungsmuster für die autonome Roboternavigation. Entwickelt für den Kurs Mobile Robotics Programming.",
@@ -1181,7 +1189,7 @@ const translations = {
     beyond_travel:"Ich hatte das Glück, einiges zu erkunden: <strong>USA, England, Schottland, Irland, Ägypten, Deutschland, Albanien, Belgien, Georgien, Tschechien, Frankreich</strong> und die <strong>Niederlande</strong>.",
     beyond_art:"Museen und Galerien sind eine meiner liebsten Arten, Zeit in einer neuen Stadt zu verbringen. Drei Werke, zu denen ich immer wieder zurückkehre:",
     beyond_volunteer:'Während meines Studiums habe ich regelmäßig in einer gemeinnützigen Gemeinschaftsküche mitgeholfen — beim Zubereiten und Ausgeben von Mahlzeiten für Menschen in Not.',
-    contact_desc:"Jetzt in Bochum, Deutschland für meinen Master. Offen für Werkstudentenstellen in KI-/LLM-Engineering, Daten oder Softwareentwicklung — ca. 10–12 Std./Woche neben einer Hilfskrafttätigkeit (in den Semesterferien mehr), ab sofort verfügbar; vor Ort oder hybrid im Ruhrgebiet/Rheinland oder remote. Ob Kommilitone, Forscher oder Arbeitgeber — ich freue mich über eine Nachricht.",
+    contact_desc:"Jetzt in Bochum, Deutschland für meinen Master. Offen für Werkstudentenstellen in KI-/LLM-Engineering, Daten oder Softwareentwicklung — in der Vorlesungszeit nach Absprache 10–20 Std./Woche, in den Semesterferien bis Vollzeit, ab sofort verfügbar; vor Ort oder hybrid im Ruhrgebiet/Rheinland oder remote. Ob Kommilitone, Forscher oder Arbeitgeber — ich freue mich über eine Nachricht.",
     form_name:'Name',form_email:'E-Mail',form_message:'Nachricht',form_send:'Nachricht senden →',
     form_name_ph:'Ihr Name',form_email_ph:'ihre@email.de',form_message_ph:'Ich würde gerne über... sprechen.',
     form_success:'Nachricht gesendet — ich melde mich bald.',
@@ -1190,8 +1198,8 @@ const translations = {
   tr: {
     exp0_title:"Öğrenci Asistanı (HiWi)",exp0_desc:"TransparentNLP projesinde araştırma yazılımı — güvenilir ve açıklanabilir NLP/LLM sistemleri.",badge_starts:"01/2027'de başlıyor",
     nav_about:'Hakkımda',nav_skills:'Beceriler',nav_projects:'Projeler',nav_experience:'Deneyim',nav_education:'Eğitim',nav_references:'Referanslar',nav_beyond:'Kişisel',nav_contact:'İletişim',
-    hero_tag:'iOS Mühendisi → YZ / ML · RUB Bochum Y.Lisans',
-    hero_desc:"6+ yıl boyunca 250K+ kullanıcı için bankacılık ve e-ticaret uygulamaları geliştirmiş bir iOS mühendisi — şimdi Bochum'dayım ve Ruhr-Universität Bochum'da Uygulamalı Bilgisayar Bilimleri yüksek lisansı yapıyorum; hedefim YZ/ML mühendisi olmak. Enerji tahmin pipeline'ları, tıbbi görüntüleme modelleri ve cihaz üstü çıkarım.",
+    hero_tag:'Yazılım Mühendisi → YZ / ML · RUB Bochum Y.Lisans',
+    hero_desc:"6+ yıl boyunca 250K+ kullanıcı için bankacılık ve e-ticaret uygulamaları geliştirmiş bir yazılım mühendisi — şimdi Bochum'dayım ve Ruhr-Universität Bochum'da Uygulamalı Bilgisayar Bilimleri yüksek lisansı yapıyorum; hedefim YZ/ML mühendisi olmak. Enerji tahmin pipeline'ları, tıbbi görüntüleme modelleri ve cihaz üstü çıkarım.",
     available_pill:'Müsait · Bochum',
     title_about:'Hakkımda',title_skills:'Teknik Yetkinlikler',title_projects:'İşler & Projeler',title_experience:'İş Geçmişi',title_education:'Akademik Geçmiş',title_references:'Tavsiye Mektupları',title_beyond:'İş Dışında',title_contact:'İletişime Geçin',
     about_p1:"Temmuz 2026'ya kadar OBSS'te, BKT Bank için yürütülen müşteri projesinde Yazılım Mühendisi (iOS) olarak Kosova ve Arnavutluk'taki yüz binlerce müşterinin her gün kullandığı bankacılık uygulamalarını geliştirdim. Şimdi Uygulamalı Bilgisayar Bilimleri yüksek lisansım için Bochum'dayım.",
@@ -1209,8 +1217,8 @@ const translations = {
     projects_intro:'Global markalar ve finans kuruluşları için üretim uygulamaları ve kişisel makine öğrenmesi projeleri.',
     exp_intro:"Fintech, global perakende ve enerji teknolojisinde 6+ yıl — İzmir'den İstanbul'a, Avrupa, İngiltere, Orta Doğu ve Balkanlar'da ekiplerle.",
     languages_title:'Diller',certs_title:'Sertifikalar',
-    kmk_label:'Resmi Alman Tanıması',kmk_title:'KMK Zeugnisbewertung — Alman lisans derecesiyle eşdeğer',kmk_desc:'KMK Zentralstelle für ausländisches Bildungswesen, Bonn tarafından verilmiştir. Kayıt No. LN2025/77597-1, Ağustos 2025.',
-    ref_intro:"Yaşar Üniversitesi'ndeki akademik danışmanlarımdan ve OBSS, EPAM Systems ile Onur Enerji'deki yöneticilerimden tavsiye mektupları. Tümü talep üzerine sunulabilir.",
+    kmk_label:'Resmi Alman Tanıması',kmk_title:'KMK Zeugnisbewertung — Alman lisans derecesiyle eşdeğer',kmk_desc:'KMK Zentralstelle für ausländisches Bildungswesen, Bonn tarafından verilmiştir. Ağustos 2025.',
+    ref_intro:"Akademik danışmanlarımdan ve OBSS, EPAM Systems ile Onur Enerji'deki yöneticilerimden tavsiye mektupları. Tümü talep üzerine sunulabilir.",
     rub_label:"Devam ediyor · Yüksek Lisans",rub_title:"M.Sc. Uygulamalı Bilgisayar Bilimleri — Ruhr-Universität Bochum",rub_desc:"2026/27 kış döneminden beri Almanya'daki Ruhr-Universität Bochum'da Angewandte Informatik (Uygulamalı Bilgisayar Bilimleri) yüksek lisansı yapıyorum — tahmini mezuniyet 09/2028. iOS mühendisliğinden YZ / ML'ye geçişte bir sonraki adım.",
     edu0_title:"M.Sc. Uygulamalı Bilgisayar Bilimleri",edu0_desc:"Makine öğrenmesi odaklı. Güncel dersler: Deep Learning, NLP with Deep Learning ve AI Ethics and Society. Tahmini mezuniyet 09/2028.",badge_accepted:"Devam ediyor",date_present:"günümüz",
     sk_ios:"iOS / Swift",sk_aiml:"YZ / ML / Veri",sk_eng:"Mühendislik",sk_core:"Temel",sk_fw:"Çerçeveler & Araçlar",sk_lib:"Kütüphaneler & Araçlar",sk_tools:"Araçlar & Pratikler",lang_native:"Ana dil",
@@ -1222,17 +1230,17 @@ const translations = {
     edu1_desc:"Tam zamanlı profesyonel kariyerimle birlikte yürüttüğüm yarı zamanlı açıköğretim derecesi. Bilişim sistemleri, iş analitiği, veritabanı programlama, algoritmalar ve veri madenciliği dersleri — yazılım ve yapay zeka uygulamalarının iş ve sistem bağlamına tamamlayıcı bir bakış açısı sağladı.",
     edu2_desc:"Tamamı %100 İngilizce verilen tam zamanlı yazılım mühendisliği programı. Algoritmalar, veri yapıları, yazılım mimarisi, işletim sistemleri, veritabanları, NLP, yapay zeka, mobil geliştirme ve mobil robotik konularını kapsadı. Her iki bitirme projesinden de A / A− ile mezun oldum. KMK tarafından Almanya lisans derecesiyle eşdeğer olarak değerlendirildi (Ağustos 2025).",
     ref1_role:"Yazılım Mühendisliği Bölümü · IIT Chicago Doktoralı",ref2_role:"Yazılım Mühendisliği Bölüm Başkanı",ref3_role:"Yazılım Mühendisliği Bölümü",ref4_role:"CEO, Onur Enerji & carbon.ninja",ref5_role:"AI GTM Lead, Google · OBSS'deki eski Yöneticim",ref6_role:"Mobile Tech Lead, EPAM Systems",
-    ref_src_acad:"Akademik · Yaşar Üniversitesi",ref_src_onur:"Sektör · Onur Enerji",ref_src_obss:"Sektör · OBSS",ref_src_epam:"Sektör · EPAM Systems",
+    ref_src_acad:"Akademik Referans",ref_src_onur:"Sektör · Onur Enerji",ref_src_obss:"Sektör · OBSS",ref_src_epam:"Sektör · EPAM Systems",
     pd_sana:"Claude vision API ile fotoğraftan öğün analizi (kalori, makrolar, sağlık skoru), barkod tarama ve HealthKit verileri, alerjiler ve diyet tipine göre kişiselleştirilen LLM tabanlı beslenme önerileri. SwiftUI ve HealthKit ile geliştirildi, 6 dile yerelleştirildi (TR, DE, EN, ES, PT, FR) — App Store'da yayında.",
     pd_bkt:"250K+ kullanıcıya hizmet veren iki bankacılık uygulamasının çekirdek geliştiricisi. Kimlik kartıyla onboarding, hesap yönetimi, para transferi, kartsız para çekme, QR ödemeleri ve RIA Money Transfer geliştirdim. SSL pinning, Wultra Shield, Keychain ve JWT ile güvenli hale getirildi.",
-    pd_nike:"Nike'ın bölgesel iOS uygulaması için temel mimariyi ve çekirdek özellikleri geliştirdim: açılış ekranı, akıcı animasyonlar, Arapça-İngilizce RTL yerelleştirmesi, kullanıcı kayıt akışları ve ana navigasyon. SnowplowTracker ve Firebase ile analitik.",
+    pd_nike:"Nike'ın bölgesel iOS uygulaması için çekirdek özellikleri geliştirdim: açılış ekranı, akıcı animasyonlar, Arapça-İngilizce RTL yerelleştirmesi, kullanıcı kayıt akışları ve ana navigasyon. SnowplowTracker ve Firebase ile analitik.",
     pd_ua:"BAE, Suudi Arabistan ve Kuveyt'te ürün detay sayfaları, adres yönetimi ve çok adımlı ödeme için kilit iOS geliştiricisi. Tam Arapça-İngilizce RTL desteği. Google Maps, MapKit ve CoreLocation ile Click & Collect uygulaması.",
     pd_bloom:"BAE, Suudi Arabistan ve Kuveyt'te Bloomingdale's iOS uygulamasına katkıda bulundum. Ürün gezinme, istek listesi ve sepet yönetimi ile Apple Pay ödeme geliştirdim. Piksel mükemmelliğinde lüks arayüzle Face ID / Touch ID biyometrik kimlik doğrulama uyguladım.",
     pd_dropkick:"Dropkick sneaker ve streetwear uygulamasını MVVM-R ile sıfırdan geliştirdim: ürün listeleri, beden seçiciler, süreli ve çekilişli satın alma akışları, özel lansmanlar için push bildirimleri ve eksiksiz App Store gönderim süreci.",
     pd_that:"BAE merkezli bu lüks perakende uygulaması için çekirdek alışveriş akışlarını ve modüler arayüzü geliştirdim. Keychain ile güvenli ödeme akışları, GCD ile optimize edilmiş arka plan işleme, Alamofire ve URLSession ile ağ iletişimi.",
     pd_nice:"Nice Stores moda markası için sıfırdan tam bir MVC-R alışveriş uygulaması geliştirdim — çekirdek alışveriş akışları, modüler yeniden kullanılabilir bileşenler, Firebase ve Salesforce analitiği ve App Store gönderim süreci. Tüm ağ iletişimini Alamofire/URLSession ile yönettim ve GCD ile UI performansını optimize ettim.",
     pd_carbon:"Büyük ölçekli enerji ve hava durumu verisi alımı için otomatik ML veri pipeline'ları kurdum. Elektrik tüketimi tahmini ve talep-zirvesi önleme için regresyon ve zaman serisi modelleri geliştirip doğruladım.",
-    pd_xray:"Göğüs röntgenlerinden pnömoni tespiti için uçtan uca derin öğrenme pipeline'ı. Kaggle veri kümesinde (5.800+ görüntü) transfer öğrenme ile EfficientNet-B0 ve sınıf dengesizliğine karşı iki aşamalı ince ayar — %87,7 test doğruluğu, ROC-AUC 0,96 ve her tahmini açıklayan Grad-CAM ısı haritaları.",
+    pd_rag:"Üniversite ders slaytları üzerinde, kaynak göstererek (slayt/sayfa) cevap veren RAG tabanlı soru-cevap asistanı: PDF okuma → parçalama → embedding ile arama → LLM cevabı; FastAPI ve Docker ile sunuluyor. Devam ediyor (12/2026).",pd_xray:"Göğüs röntgenlerinden pnömoni tespiti için uçtan uca derin öğrenme pipeline'ı. Kaggle veri kümesinde (5.800+ görüntü) transfer öğrenme ile EfficientNet-B0 ve sınıf dengesizliğine karşı iki aşamalı ince ayar — %87,7 test doğruluğu, ROC-AUC 0,96 ve her tahmini açıklayan Grad-CAM ısı haritaları.",
     pd_mljob:"LinkedIn iş ilanlarının kıdem seviyesini (Entry / Mid-Senior / Director) maaş, çalışma türü, uzaktan çalışma ve başlık anahtar kelimelerinden tahmin eden Random Forest sınıflandırıcı — 123 bin ilanlık Kaggle veri kümesi 28 bin tam kayda filtrelendi, %72 doğruluk, Streamlit tahmin uygulamasıyla sunuldu.",pd_jobmkt:"9 binden fazla veri iş ilanında iş unvanları üzerinde NLP (TF-IDF ve LDA konu modelleme); Ridge, Random Forest ve Gradient Boosting'i karşılaştıran ve SHAP ile açıklanan maaş regresyonu. K-Means ve PCA ile rol segmentasyonu; pazar keşfi ve maaş tahmini için üç sekmeli Streamlit uygulaması.",
     pd_voice:"Konuşma tanıma, niyet ayrıştırma ve TTS sentezini birleştiren sesli asistan — kısıtlı ve gerçek zamanlı bir ortamda uygulamalı NLP ve insan-bilgisayar etkileşimi keşfi.",
     pd_ros:"ROS ve Python ile geliştirilen mobil robotik projesi — otonom robot navigasyonu için eşmerkezli dairesel hareket desenleri uygular. Mobil Robotik Programlama dersi için geliştirildi.",
@@ -1241,7 +1249,7 @@ const translations = {
     beyond_travel:"<strong>ABD, İngiltere, İskoçya, İrlanda, Mısır, Almanya, Arnavutluk, Belçika, Gürcistan, Çekya, Fransa</strong> ve <strong>Hollanda</strong>'yı gezdim.",
     beyond_art:"Müzeler ve sanat galerileri yeni bir şehirde en sevdiğim aktiviteler arasında. Sürekli aklıma gelen üç eser:",
     beyond_volunteer:"Üniversite yıllarımda yerel bir toplum mutfağında düzenli olarak gönüllü çalıştım.",
-    contact_desc:"Yüksek lisansım için artık Almanya, Bochum'dayım. YZ/LLM mühendisliği, veri veya yazılım geliştirme alanlarında Werkstudent (yarı zamanlı öğrenci) pozisyonlarına açığım — bir öğrenci asistanlığının yanında haftada yaklaşık 10–12 saat (dönem aralarında daha fazla), hemen başlayabilirim; Ruhr/Rheinland bölgesinde ofisten veya hibrit, ya da uzaktan. İster öğrenci, ister araştırmacı, ister işveren olun — iletişime geçmekten memnuniyet duyarım.",
+    contact_desc:"Yüksek lisansım için artık Almanya, Bochum'dayım. YZ/LLM mühendisliği, veri veya yazılım geliştirme alanlarında Werkstudent (yarı zamanlı öğrenci) pozisyonlarına açığım — ders döneminde anlaşmaya göre haftada 10–20 saat, dönem aralarında tam zamana kadar, hemen başlayabilirim; Ruhr/Rheinland bölgesinde ofisten veya hibrit, ya da uzaktan. İster öğrenci, ister araştırmacı, ister işveren olun — iletişime geçmekten memnuniyet duyarım.",
     form_name:'İsim',form_email:'E-posta',form_message:'Mesaj',form_send:'Mesaj Gönder →',
     form_name_ph:'Adınız',form_email_ph:'siz@ornek.com',form_message_ph:'Şunları konuşmak istiyorum...',
     form_success:'Mesajınız gönderildi — yakında yazarım.',
